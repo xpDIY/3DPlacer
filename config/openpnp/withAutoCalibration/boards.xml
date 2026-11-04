@@ -1,0 +1,5 @@
+<openpnp-boards>
+   <board>/Users/lxp/dev/3dplacer_pcb/boards/strip.board.xml</board>
+   <board>/Users/lxp/dev/3dplacer_pcb/exports/feeder.board.xml</board>
+   <board>/Users/lxp/dev/3dplacer_pcb/boards/test.board.xml</board>
+</openpnp-boards>
